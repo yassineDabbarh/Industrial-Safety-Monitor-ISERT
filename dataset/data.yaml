@@ -1,0 +1,11 @@
+﻿path: C:/Users/HH/Industrial-Safety-Monitor-ISERT/dataset
+train: images/train
+val: images/val
+
+nc: 4
+
+names:
+  0: head_with_helmet
+  1: head
+  2: person_with_helmet
+  3: person_no_helmet

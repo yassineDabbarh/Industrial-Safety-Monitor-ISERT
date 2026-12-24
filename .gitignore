@@ -1,0 +1,16 @@
+﻿.venv/
+__pycache__/
+*.pyc
+runs/
+
+# Dataset : conserver uniquement la configuration
+dataset/*
+!dataset/data.yaml
+
+# Vidéos originales et annotées
+videos/
+results/videos/
+
+# Fichiers temporaires
+*.log
+.DS_Store
